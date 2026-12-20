@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rebel</title>
+    <link rel="stylesheet" href="Styling.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h1>The Rebel</h1>
+    <a href="index.html">Back to main page</a>
+
+    <p>The Rebel is a 1980s-inspired rhythm shooter made in Unreal Engine 5 by the Neon Highway team for the
+        "Rhythm and Rebellion" project. You play as The Rebel, who raids Megatower 256ABB to rid it of the gang
+        inside. Shots fired on the beat of the music deal extra damage. I was one of the two programmers on the
+        team.</p>
+    <p>Play it on itch.io: <a href="https://dtr0.itch.io/the-rebel">dtr0.itch.io/the-rebel</a></p>
+    <img src="Assets/TheRebel.png" alt="The Rebel's itch.io page showing in-game screenshots">
+
+    <h2>How I made it</h2>
+    <p>I made the game with my team in Unreal Engine 5 using blueprints. My first job was a quartz clock system that
+        checks, in milliseconds, how close the player's click is to the beat of the song. My teammate had built a
+        simpler sync system that already worked, so we used theirs and I put mine on hold.</p>
+    <p>I then made the enemy AI. It uses a behaviour tree, an AI controller and AI perception, based on DOOM's
+        enemies, so enemies patrol, spot the player, turn towards them and shoot. I also built the main menu with a
+        widget blueprint. Its settings menu saves window mode, resolution, graphics, VSync and music volume. I added
+        controller support with the Enhanced Input system, including vibration when the player shoots.</p>
+    <p>I also whiteboxed the first two levels. They are inspired by the tower blocks in Judge Dredd and Cyberpunk
+        2077. For the first level's lighting I used a post process volume to make it night, then added purple point
+        lights and a purple sky for a synthwave, 80s look.</p>
+    <img src="Assets/TheRebelWhitebox.png" alt="Whiteboxed megatower level in Unreal Engine 5">
+    <img src="Assets/TheRebelLighting.png" alt="The first level at night with purple lighting">
+
+    <h2>What I learned</h2>
+    <p>I learned how to use Unreal Engine 5's quartz clock and MetaSounds to sync gameplay to music, and how to build
+        enemy AI with behaviour trees and AI perception. I learned how to make a settings menu that saves the
+        player's choices and controls music volume with sound classes. I also learned how to add controller inputs and
+        force feedback, which I can now use in future games.</p>
+    <p>Working with my team taught me to use a Trello board to track tasks and Microsoft Teams to talk and share
+        assets. Playtesters' feedback sheets showed what players enjoyed and what to improve, such as giving enemies
+        bigger hitboxes.</p>
+
+    <h2>What I found challenging</h2>
+    <p>Linking the quartz clock to the player firing a gun was difficult because the tutorials I found didn't cover
+        rhythm action games. My first enemy AI also wouldn't shoot, so I rebuilt it from a different tutorial.</p>
+    <p>One bug made the player die instantly. The lead programmer and I first thought several bullets were hitting at
+        once, but bullets were really too fast and too strong. We lowered bullet damage to 5 and speed to 2000. That
+        made the game too easy, so we delayed health regeneration from 5 to 10 seconds. I also couldn't get the main
+        menu buttons to change colour when selected with a controller.</p>
+
+    <h2>Promotion</h2>
+    <p>To promote the game we made a DIY punk poster. Its background is a 2000AD comic page and the game's name is
+        written in ransom note-style lettering, to match the game's theme of rebellion and its 1980s style.</p>
+    <img src="Assets/TheRebelPoster.png" alt="DIY punk poster for The Rebel">
+</body>
+
+</html>

@@ -1,6 +1,6 @@
 body {background-color: #4298DA; font-family: "Roboto Mono", monospace; margin: 10px;
 }
-img {display:block; border-radius: 10px;}
+img {display:block; border-radius: 10px; max-width: 100%; height: auto;}
 .Game-Summary {
     
     padding:20px;
